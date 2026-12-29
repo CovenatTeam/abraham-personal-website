@@ -37,7 +37,8 @@ body{padding-top:84px}
 .hero{position:relative;background:var(--maroon-dark);color:#fff;padding:64px 0;min-height:600px;display:flex;align-items:center;overflow:hidden}
 .hero-bg{position:absolute;inset:0;z-index:0;background-image:url('https://raw.githubusercontent.com/CovenatTeam/abraham-website-media/main/telegram-cloud-photo-size-4-5882261714412179990-y.jpg');background-size:cover;background-position:center 20%;background-repeat:no-repeat;transform:scaleX(-1)}
 .hero-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(to bottom right,rgba(48,28,37,.75) 0%,rgba(18,0,14,.55) 100%)}
-.hero-content{position:relative;z-index:2;max-width:620px}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero-content{max-width:620px}
 .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);padding:8px 16px;border-radius:999px;font-size:13px;margin-bottom:22px}
 .badge svg{width:14px;height:14px;fill:#f5c518;flex:none}
 .hero h1{font-size:44px;line-height:1.15;margin:0 0 20px;font-weight:400}
