@@ -6,4 +6,27 @@ document.addEventListener('DOMContentLoaded', function () {
       links.classList.toggle('open');
     });
   }
+
+  var carousel = document.querySelector('.t-carousel');
+  if (carousel) {
+    var grid = carousel.querySelector('.t-grid');
+    var firstCard = grid.querySelector('.t-card');
+    var left = carousel.querySelector('.t-arrow-left');
+    var right = carousel.querySelector('.t-arrow-right');
+    var scrollStep = function () {
+      var style = getComputedStyle(grid);
+      var gap = parseFloat(style.columnGap || style.gap || 24);
+      return firstCard.getBoundingClientRect().width + gap;
+    };
+    if (left) {
+      left.addEventListener('click', function () {
+        grid.scrollBy({ left: -scrollStep(), behavior: 'smooth' });
+      });
+    }
+    if (right) {
+      right.addEventListener('click', function () {
+        grid.scrollBy({ left: scrollStep(), behavior: 'smooth' });
+      });
+    }
+  }
 });
