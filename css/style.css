@@ -85,7 +85,9 @@ body{padding-top:84px}
 .about-grid{display:grid;grid-template-columns:320px 1fr;gap:48px;align-items:end;margin-top:8px}
 @media(max-width:800px){.about-grid{grid-template-columns:1fr}}
 .about-photo{border-radius:var(--radius);aspect-ratio:1/1;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;font-size:13px;text-align:center;padding:16px}
+.about-name-row{display:flex;align-items:flex-start;gap:32px;flex-wrap:wrap}
 .about-grid h3{font-size:28px;font-weight:400;margin:0 0 16px}
+.about-roles{list-style:none;margin:6px 0 0;padding:0;font-size:15px;line-height:1.8;color:rgba(255,255,255,.7);font-weight:400}
 .about-grid p{font-size:20px;line-height:1.4;margin:0 0 16px}
 .about-grid p:last-of-type{margin-bottom:0}
 .about-grid .name-em{font-weight:500}
@@ -114,6 +116,7 @@ body{padding-top:84px}
 .pf-item p{margin:0;padding:14px 16px;font-weight:600;font-size:14px}
 .pf-item-link{display:block}
 .pf-item-link:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(90,45,60,.18)}
+.pf-item-link:hover .pf-thumb img{transform:scale(1.05)}
 .pf-thumb img{transition:transform .35s ease}
 
 /* Testimonials */
@@ -145,5 +148,5 @@ footer{background:var(--maroon-dark);color:#f0e4e8;padding:56px 0 28px}
 .footer-grid a,.footer-grid p{display:block;font-size:14px;opacity:.85;margin:0 0 10px}
 .footer-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;opacity:.7;border-top:1px solid rgba(255,255,255,.12);padding-top:20px}
 
-.page-hero{background:var(--maroon);color:#fff;padding:48px 0;text-align:center}
+.page-hero {background:var(--maroon);color:#fff;padding:48px 0;text-align:center}
 .page-hero h1{margin:0;font-size:32px}
