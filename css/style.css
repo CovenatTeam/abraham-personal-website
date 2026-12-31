@@ -95,10 +95,10 @@ img{max-width:100%;display:block}
 .about-photo:hover img{transform:scale(1.04)}
 .about-content{grid-area:content}
 .about-page-hero{padding:128px 0 64px}.about-page-hero .about-grid p{text-align:justify}
-.about-page-hero .about-grid{grid-template-columns:350px 1fr;column-gap:16px}
+.about-phot.about-page-hero .about-grid{grid-template-columns:350px 1fr;column-gap:16px}.about-page-hero .wrap{max-width:1320px}o-wrap .about-photo{aspect-ratio:350/320;padding:0;background:none;display:block}
 .about-page-hero .about-title{font-size:30px;font-weight:700;margin:0 0 32px}
 .about-photo-wrap{grid-area:photo;display:flex;flex-direction:column;gap:8px}
-.about-photo-wrap .about-photo{aspect-ratio:350/320}
+.about-photo-wrap .about-photo{aspect-ratio:350/320;padding:0;background:none;display:block}
 .about-name-box{background:#543041;border-radius:12px;padding:16px;color:#fff;font-size:24px;font-weight:500;line-height:1.25;text-align:center}
 @media(max-width:800px){.about-page-hero{padding:128px 0 48px}}
 .about-name-row{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
